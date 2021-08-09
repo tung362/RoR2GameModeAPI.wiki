@@ -4,7 +4,7 @@ Handles registrations of custom vote polls, headers, selections, and choices
 The module should be treated like a `static class` and should be accessed accordingly `VoteAPI.PropertyFieldOrMethod`.  
 Do all registrations right when your mod is added or you might run into problems  
 
-### Vote poll:  
+### Vote Poll:  
 Vote polls is a masked container for storing the results of your votes after leaving the lobby scene.  
 
 **How do I register a new custom vote poll?**  
@@ -34,7 +34,7 @@ static void OnPreGameStart()
 }
 ```
 
-### Vote header:  
+### Vote Header:  
 Vote header is the category header.  
 ![alt text](https://i.imgur.com/BMIl13D.png)  
 **How do I register a new custom vote header?**  
@@ -44,7 +44,7 @@ RuleCategoryDef myHeader = VoteAPI.AddVoteHeader("My header name", new Color(1.0
 ```
 You then use the returned header for vote selection registration.  
 
-### Vote selection:  
+### Vote Selection:  
 Vote selection is the choice selector from a group of choices.  
 ![alt text](https://i.imgur.com/5lihjnU.png)  
 **How do I register a new custom vote selection?**  
@@ -70,7 +70,7 @@ mySelection.defaultChoiceIndex = 0; //Since myFirstChoice is the first choice to
 ```
 You then use the returned selection for vote choice registration.  
 
-### Vote choice:  
+### Vote Choice:  
 Vote choice is one of the candidates that the vote selection could choose.  
 ![alt text](https://i.imgur.com/CxxELsA.png)  
 **How do I register a new custom vote choice?**  
