@@ -1,7 +1,7 @@
 **APIs**  
-[GameModeAPI]()  
-[VoteAPI]()  
+[GameModeAPI](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeAPI)  
+[VoteAPI](https://github.com/tung362/RoR2GameModeAPI/wiki/VoteAPI)  
 
 **Utilities**  
-[EmbeddedUtils]()  
-[GameModeUtils]()  
+[EmbeddedUtils](https://github.com/tung362/RoR2GameModeAPI/wiki/EmbeddedUtils)  
+[GameModeUtils](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeUtils)  
