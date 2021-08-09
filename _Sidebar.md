@@ -1,7 +1,7 @@
 **APIs**  
-GameModeAPI  
-VoteAPI  
+[GameModeAPI]()  
+[VoteAPI]()  
 
 **Utilities**  
-EmbeddedUtils  
-GameModeUtils  
+[EmbeddedUtils]()  
+[GameModeUtils]()  
