@@ -15,7 +15,7 @@ VoteAPI.AddVotePoll("MyVotePoll");
 **How do I access and check a custom vote poll result?**  
 After leaving the lobby scene the API stores the results in `VoteAPI.VoteResults` and can be accessed by typing in your poll's name as the index.  
 To check if a specific vote choice was chosen from the poll you use `HasVote(choiceIndex)` `choiceIndex` is the index representing your vote choice (from 1-32).  
-A easy place to do all this is by using the built in hook `GameModeAPI.OnPreGameStart += OnPreGameStart` from [GameModeAPI](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeAPI).
+A easy place to do all this is by using the built-in hook `GameModeAPI.OnPreGameStart += OnPreGameStart` from [GameModeAPI](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeAPI).
 ```cs
 static void OnPreGameStart()
 {
