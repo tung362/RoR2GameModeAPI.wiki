@@ -53,8 +53,8 @@ ChoiceMenu myFirstChoice = new ChoiceMenu
 {
     TooltipName = "My first choice name", //Choice title and name, ensure your choice name is always unique locally to the selection it belongs to
     TooltipNameColor = new Color(0.0f, 0.58f, 1.0f, 0.4f), //Choice title background color
-    TooltipBody = "My choice description", //Choice discription
-    TooltipBodyColor = Color.black, //Choice discription background color
+    TooltipBody = "My choice description", //Choice description
+    TooltipBodyColor = Color.black, //Choice description background color
     IconPath = "@MyAssetBundle:Assets/Resources/UI/MySprite.png, //Choice sprite icon path, can be left null if no assets are available
     ChoiceIndex = 1, //Index representing the choice, ensure it is unique locally to the vote poll it belongs to (1-32, or -1 to represent off if its a toggle)
     VotePollKey = "MyVotePoll", //The vote poll this choice belongs to
@@ -63,6 +63,9 @@ ChoiceMenu myFirstChoice = new ChoiceMenu
 
 //Creates and registers a custom vote selection
 RuleDef mySelection = VoteAPI.AddVoteSelection(myHeader, "My selection name", myFirstChoice); //Ensure your selection name is always unique
+
+//Set the default choice
+mySelection.defaultChoiceIndex = 0; //Since myFirstChoice is the first choice to be added it's index is 0
 ```
 You then use the returned selection for vote choice registration.
 
@@ -71,4 +74,19 @@ Vote choice is one of the candidates that the vote selection could choose
 ![alt text](https://i.imgur.com/CxxELsA.png)  
 **How do I register a new custom vote choice?**  
 ```cs
+//Defines for the vote selection's second choice, can be condensed by using the constructor instead
+ChoiceMenu mySecondChoice = new ChoiceMenu
+{
+    TooltipName = "My second choice name", //Choice title and name, ensure your choice name is always unique locally to the selection it belongs to
+    TooltipNameColor = new Color(0.0f, 0.58f, 1.0f, 0.4f), //Choice title background color
+    TooltipBody = "My choice description", //Choice description
+    TooltipBodyColor = Color.black, //Choice description background color
+    IconPath = "@MyAssetBundle:Assets/Resources/UI/MySprite.png, //Choice sprite icon path, can be left null if no assets are available
+    ChoiceIndex = 2, //Index representing the choice, ensure it is unique locally to the vote poll it belongs to (1-32, or -1 to represent off if its a toggle)
+    VotePollKey = "MyVotePoll", //The vote poll this choice belongs to
+    ExtraData = null //Extra information to include should this choice be chosen by the vote selection it belongs to
+};
+
+//Creates and registers a custom vote choice
+VoteAPI.AddVoteChoice(mySelection, mySecondChoice);
 ```
