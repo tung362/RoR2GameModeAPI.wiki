@@ -27,6 +27,8 @@ GameModeAPI.OnPlayerDisconnect += OnPlayerDisconnect;
 ```
 
 ### Modules:  
+Under the namespace `RoR2GameModeAPI`  
+
 **GameModeAPI**  
 [GameModeAPI](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeAPI) implements a game mode selection system to multiplayer and single player lobbies  
 
@@ -34,6 +36,8 @@ GameModeAPI.OnPlayerDisconnect += OnPlayerDisconnect;
 [VoteAPI](https://github.com/tung362/RoR2GameModeAPI/wiki/VoteAPI) implements a voting system to multiplayer and single player lobbies  
 
 ### Utilities:  
+Under the namespace `RoR2GameModeAPI.Utils`  
+
 **EmbeddedUtils**  
 [EmbeddedUtils](https://github.com/tung362/RoR2GameModeAPI/wiki/EmbeddedUtils) useful utilities methods for handling the loading of embedded files within a assembly  
 
