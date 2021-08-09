@@ -27,9 +27,15 @@ GameModeAPI.OnPlayerDisconnect += OnPlayerDisconnect;
 ```
 
 ### Modules:  
-
 **GameModeAPI**  
-GameModeAPI implements a game mode selection system to multiplayer and single player lobbies
+[GameModeAPI]() implements a game mode selection system to multiplayer and single player lobbies  
 
 **VoteAPI**  
-VoteAPI implements a voting system to multiplayer and single player lobbies
+[VoteAPI]() implements a voting system to multiplayer and single player lobbies  
+
+### Utilities:  
+**EmbeddedUtils**  
+[EmbeddedUtils]() Useful utilities methods for handling the loading of embedded files within a assembly  
+
+**GameModeUtils**  
+[GameModeUtils]() Useful utilities methods for handling game mode functionalities  
