@@ -39,6 +39,7 @@ Vote header is the category header
 ![alt text](https://i.imgur.com/BMIl13D.png)  
 **How do I register a new custom vote header?**  
 ```cs
+//Creates and registers a custom vote header
 RuleCategoryDef myHeader = VoteAPI.AddVoteHeader("My header name", new Color(1.0f, 0.0f, 0.0f, 1.0f), false);
 ```
 You then use the returned header for vote selection registration.
