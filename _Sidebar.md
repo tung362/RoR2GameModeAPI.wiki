@@ -2,6 +2,6 @@
 GameModeAPI  
 VoteAPI  
 
-### APIs  
+### Utilities  
 EmbeddedUtils  
 GameModeUtils  
