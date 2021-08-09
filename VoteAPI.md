@@ -35,7 +35,7 @@ static void OnPreGameStart()
 ```
 
 ### Vote header:  
-Vote header is the category header  
+Vote header is the category header.  
 ![alt text](https://i.imgur.com/BMIl13D.png)  
 **How do I register a new custom vote header?**  
 ```cs
@@ -45,7 +45,7 @@ RuleCategoryDef myHeader = VoteAPI.AddVoteHeader("My header name", new Color(1.0
 You then use the returned header for vote selection registration.  
 
 ### Vote selection:  
-Vote selection is the choice selector from a group of choices  
+Vote selection is the choice selector from a group of choices.  
 ![alt text](https://i.imgur.com/5lihjnU.png)  
 **How do I register a new custom vote selection?**  
 ```cs
@@ -71,7 +71,7 @@ mySelection.defaultChoiceIndex = 0; //Since myFirstChoice is the first choice to
 You then use the returned selection for vote choice registration.  
 
 ### Vote choice:  
-Vote choice is one of the candidates that the vote selection could choose  
+Vote choice is one of the candidates that the vote selection could choose.  
 ![alt text](https://i.imgur.com/CxxELsA.png)  
 **How do I register a new custom vote choice?**  
 ```cs
