@@ -35,7 +35,7 @@ GameModeAPI.OnPlayerDisconnect += OnPlayerDisconnect;
 
 ### Utilities:  
 **EmbeddedUtils**  
-[EmbeddedUtils](https://github.com/tung362/RoR2GameModeAPI/wiki/EmbeddedUtils) Useful utilities methods for handling the loading of embedded files within a assembly  
+[EmbeddedUtils](https://github.com/tung362/RoR2GameModeAPI/wiki/EmbeddedUtils) useful utilities methods for handling the loading of embedded files within a assembly  
 
 **GameModeUtils**  
-[GameModeUtils](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeUtils) Useful utilities methods for handling game mode functionalities  
+[GameModeUtils](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeUtils) useful utilities methods for handling game mode functionalities  
