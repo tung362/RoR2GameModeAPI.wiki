@@ -20,12 +20,12 @@ GameModeAPI.OnPlayerDisconnect += OnPlayerDisconnect;
 ```
 
 ### Game Mode:  
-Game mode changes the game session's behaviors allowing for more varieties of gameplay.
+Game mode changes the game session's behaviors allowing for more varieties of gameplay.  
 
 **How do I create a new custom game mode?**  
 The API provides a base class called `GameMode` that on it's own acts exactly like the `vanilla game mode` but expanded to be able to customize a few features.  
 Every custom game mode should inherit the `GameMode` class as it's root foundation and expand it's functionality to tailor a unique game mode.  
-`GameMode` provides some useful callback methods to create various custom gameplay behaviors but also leaves room for expandability for custom hooks where it lacks by using the `SetExtraHooks` and `UnsetExtraHooks` callback methods.
+`GameMode` provides some useful callback methods to create various custom gameplay behaviors but also leaves room for expandability for custom hooks where it lacks by using the `SetExtraHooks` and `UnsetExtraHooks` callback methods.  
 ```cs
 public class MyGameMode : GameMode
 {
@@ -86,7 +86,7 @@ public class MyGameMode : GameMode
 }
 ```
 
-The base `GameMode` class also comes with a few built-in settings fields that can change the behavior of the custom game mode.
+The base `GameMode` class also comes with a few built-in settings fields that can change the behavior of the custom game mode.  
 ```cs
 //Allow vanilla's mob spawning system
 //Turning this to false will prevent mobs from spawning by normal means
@@ -126,4 +126,15 @@ IReadOnlyDictionary<string, GameMode> gameModes = GameModeAPI.GameModes;
 **How do I check what the active game mode is?**  
 After leaving the lobby scene the API stores the active game mode in `GameModeAPI.ActiveGameMode`.  
 `GameModeAPI.ActiveGameMode` will be null if currently not in a game session or the game mode mod that the host is running is not installed on the local machine.  
-A easy place to do all this is by using the built in hook GameModeAPI.OnPreGameStart += OnPreGameStart from [GameModeAPI](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeAPI).
+A easy place to do all this is by using the built-in hook `GameModeAPI.OnPreGameStart += OnPreGameStart`.  
+```cs
+static void OnPreGameStart()
+{
+    //Check if the active game mode is a MyGameMode instance
+    if (GameModeAPI.ActiveGameMode is MyGameMode)
+    {
+        //Cast the active game mode as MyGameMode
+        MyGameMode myGameMode = (MyGameMode)GameModeAPI.ActiveGameMode;
+    }
+}
+```
