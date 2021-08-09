@@ -1,11 +1,11 @@
 This module implements a voting system to multiplayer and single player lobbies.  
-Handles registrations of custom vote polls, headers, selections, and choices
+Handles registrations of custom vote polls, headers, selections, and choices  
 
 The module should be treated like a `static class` and should be accessed accordingly `VoteAPI.PropertyFieldOrMethod`.  
 Do all registrations right when your mod is added or you might run into problems  
 
 ### Vote poll:  
-Vote polls is a masked container for storing the results of your votes after leaving the lobby scene.
+Vote polls is a masked container for storing the results of your votes after leaving the lobby scene.  
 
 **How do I register a new custom vote poll?**  
 ```cs
@@ -15,7 +15,7 @@ VoteAPI.AddVotePoll("MyVotePoll");
 **How do I access and check a custom vote poll result?**  
 After leaving the lobby scene the API stores the results in `VoteAPI.VoteResults` and can be accessed by typing in your poll's name as the index.  
 To check if a specific vote choice was chosen from the poll you use `HasVote(choiceIndex)` `choiceIndex` is the index representing your vote choice (from 1-32).  
-A easy place to do all this is by using the built in hook `GameModeAPI.OnPreGameStart += OnPreGameStart` from [GameModeAPI](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeAPI). 
+A easy place to do all this is by using the built in hook `GameModeAPI.OnPreGameStart += OnPreGameStart` from [GameModeAPI](https://github.com/tung362/RoR2GameModeAPI/wiki/GameModeAPI).
 ```cs
 static void OnPreGameStart()
 {
@@ -42,7 +42,7 @@ Vote header is the category header
 //Creates and registers a custom vote header
 RuleCategoryDef myHeader = VoteAPI.AddVoteHeader("My header name", new Color(1.0f, 0.0f, 0.0f, 1.0f), false);
 ```
-You then use the returned header for vote selection registration.
+You then use the returned header for vote selection registration.  
 
 ### Vote selection:  
 Vote selection is the choice selector from a group of choices  
@@ -68,7 +68,7 @@ RuleDef mySelection = VoteAPI.AddVoteSelection(myHeader, "My selection name", my
 //Set the default choice
 mySelection.defaultChoiceIndex = 0; //Since myFirstChoice is the first choice to be added so it's index is 0
 ```
-You then use the returned selection for vote choice registration.
+You then use the returned selection for vote choice registration.  
 
 ### Vote choice:  
 Vote choice is one of the candidates that the vote selection could choose  
