@@ -66,7 +66,7 @@ ChoiceMenu myFirstChoice = new ChoiceMenu
 RuleDef mySelection = VoteAPI.AddVoteSelection(myHeader, "My selection name", myFirstChoice); //Ensure your selection name is always unique
 
 //Set the default choice
-mySelection.defaultChoiceIndex = 0; //Since myFirstChoice is the first choice to be added it's index is 0
+mySelection.defaultChoiceIndex = 0; //Since myFirstChoice is the first choice to be added so it's index is 0
 ```
 You then use the returned selection for vote choice registration.
 
