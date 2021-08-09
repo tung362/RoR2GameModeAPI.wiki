@@ -4,7 +4,7 @@ RoR2GameModeAPI is a fully networked API for the game Risk of Rain 2 that provid
 
 For example projects you can check out the one included with the API [here](https://github.com/tung362/RoR2GameModeAPI/tree/main/Example) or look at my [RoR2PVP](https://github.com/tung362/RoR2PVP) mod  
 
-### Getting started:  
+### Getting Started:  
 1. First ensure that `RoR2GameModeAPI.dll` is included in the `BepInEx\plugins` folder.  
    - This is optional but if you want to be able to also see the documentation for the API you also have to ensure that `RoR2GameModeAPI.xml` is included    in the same folder as the `RoR2GameModeAPI.dll`.  
 2. You then want to add `RoR2GameModeAPI.dll` as a reference to your project, this allows access to the API  
